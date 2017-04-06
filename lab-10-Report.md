@@ -8,6 +8,7 @@
 Accuracy result 93.7%:
 ![](https://github.com/nancyynx88/lab10/blob/master/Screenshot%20from%202017-04-05%2022-40-59.png)
 
+Confusion matrix:
 Using one picture prediction result (we can tell the picture is a rose):
 ![](https://github.com/nancyynx88/lab10/blob/master/Screenshot%20from%202017-04-05%2022-39-15.png)
 
@@ -29,3 +30,15 @@ Histogram of Activation and final_training oops:
 Distribution of Activation and final_training oops:
 ![](https://github.com/nancyynx88/lab10/blob/master/Screenshot%20from%202017-04-05%2022-49-21.png)
 
+The first phase analyzes all the images on disk and calculates the bottleneck values for each of them. What's a bottleneck?
+For this problem, the model is training only the last layer; the previous layers retain their already-trained state.
+A 'Bottleneck,' then, is an informal term we often use for the layer just before the final output layer that actually does the classification.
+
+Every image is reused multiple times during training.
+Calculating the layers behind the bottleneck for each image takes a significant amount of time.
+By caching the outputs of the lower layers on disk, they don't have to be repeatedly recalculated.
+
+
+The training accuracy shows the percentage of the images used in the current training batch that were labeled with the correct class.
+Validation accuracy: The validation accuracy is the precision (percentage of correctly-labelled images) on a randomly-selected group of images from a different set.
+Cross entropy is a loss function that gives a glimpse into how well the learning process is progressing. (Lower numbers are better here.)

@@ -16,6 +16,9 @@ Tensorboard graph result:
 Accuracy:
 ![](https://github.com/nancyynx88/lab10/blob/master/Screenshot%20from%202017-04-05%2022-44-28.png)
 
+Graph:
+![](https://github.com/nancyynx88/lab10/blob/master/png)
+
 Cross-entropy:
 ![](https://github.com/nancyynx88/lab10/blob/master/Screenshot%20from%202017-04-05%2022-44-40.png)
 
@@ -42,3 +45,10 @@ By caching the outputs of the lower layers on disk, they don't have to be repeat
 The training accuracy shows the percentage of the images used in the current training batch that were labeled with the correct class.
 Validation accuracy: The validation accuracy is the precision (percentage of correctly-labelled images) on a randomly-selected group of images from a different set.
 Cross entropy is a loss function that gives a glimpse into how well the learning process is progressing. (Lower numbers are better here.)
+
+# 2.	Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following features
+### a.	Web application for Visual Question answering 
+### b.	Connect the web application to TensorFlow API 
+
+I got this problem working with the help of TA during the tutorial class. However, when I got home, it's not working again. The terminal is showing:
+![](https://github.com/nancyynx88/lab10/blob/master/Screenshot%20from%202017-04-05%2023-25-31.png)

@@ -54,3 +54,6 @@ I got this problem working with the help of TA during the tutorial class. Howeve
 ![](https://github.com/nancyynx88/lab10/blob/master/Screenshot%20from%202017-04-05%2023-25-31.png)
 
 ![](https://github.com/nancyynx88/lab10/blob/master/lab10.JPG)
+
+The result I was getting:
+![](https://github.com/nancyynx88/lab10/blob/master/2zxo3td.jpg.png)

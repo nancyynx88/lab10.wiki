@@ -52,3 +52,5 @@ Cross entropy is a loss function that gives a glimpse into how well the learning
 
 I got this problem working with the help of TA during the tutorial class. However, when I got home, it's not working again. The terminal is showing:
 ![](https://github.com/nancyynx88/lab10/blob/master/Screenshot%20from%202017-04-05%2023-25-31.png)
+
+![](https://github.com/nancyynx88/lab10/blob/master/lab10.JPG)
